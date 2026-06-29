@@ -45,6 +45,7 @@ Draws game board
 def draw_board()
     # Call the draw method on all four button objects
 
+
 """
 Chooses a random color and appends to cpu_sequence.
 Illuminates randomly choose color
