@@ -36,7 +36,7 @@ yellow =
 
 # Variables
 colors = ["green", "red", "blue", "yellow"]
-cpu_sequence = [] # empty list
+cpu_sequence = [] 
 choice = ""
 
 """

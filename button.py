@@ -12,9 +12,8 @@ class Button(pygame.sprite.Sprite):
         self.image = pygame.Surface((230, 230))  
         self.image.fill(self.color_off)  
         self.rect = self.image.get_rect()  
+        
         # Assign x, y coordinates to the top left of the sprite  
-
-
         self.rect.topleft = ()  
         self.clicked = False  
 
